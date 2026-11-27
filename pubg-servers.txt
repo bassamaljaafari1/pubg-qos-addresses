@@ -1,0 +1,11 @@
+# PUBG QoS server candidates - observed in the user's network
+# Keep only addresses verified from live gameplay traffic.
+20.74.253.124
+162.62.127.9
+162.62.127.185
+170.106.159.3
+162.62.52.234
+162.62.234.137
+49.51.163.59
+162.62.54.92
+162.62.233.183
